@@ -135,7 +135,7 @@
     <h3 class="rating-title">Rate this<br>session</h3>
     <p class="rating-description">It takes 30 seconds and shapes<br>next year’s programme.</p>
     <p class="rating-link"><a href="https://ctttallinn.cloud/feedback">ctttallinn.cloud/feedback</a></p>
-    <p class="rating-prize">Rate the sessions you attend for a chance to win a<br>prize!</p>
+    <p class="rating-prize">Rate the sessions you attend for a chance to win a prize!</p>
   </div>
   <footer class="footer"><p>cloudtechtallinn.com</p><img src="assets/images/logo.png" alt=""><p>#CTTT27</p></footer>
 </section>
@@ -264,18 +264,21 @@
     <h3 class="rating-title">Rate this<br>session</h3>
     <p class="rating-description">It takes 30 seconds and shapes<br>next year’s programme.</p>
     <p class="rating-link"><a href="https://ctttallinn.cloud/feedback">ctttallinn.cloud/feedback</a></p>
-    <p class="rating-prize">Rate the sessions you attend for a chance to win a<br>prize!</p>
+    <p class="rating-prize">Rate the sessions you attend for a chance to win a prize!</p>
   </div>
   <footer class="footer"><p>cloudtechtallinn.com</p><img src="assets/images/logo.png" alt=""><p>#CTTT27</p></footer>
 </section>
 </div>
 </div>
 <script src="lib/reveal/reveal.js"></script>
+<script src="lib/reveal/plugin/markdown/markdown.js"></script>
+<script src="lib/reveal/plugin/notes/notes.js"></script>
 <script>
 Reveal.initialize({
-  width: 1920, height: 1080, margin: 0,
-  controls: false, progress: false, slideNumber: false,
-  hash: true, transition: 'none', center: false
+  width: 1920, height: 1080, margin: 0, minScale: 0.1, maxScale: 2,
+  hash: true, slideNumber: false, navigationMode: 'linear', progress: true, controls: true, center: false,
+  transition: 'slide', backgroundTransition: 'fade', transitionSpeed: 'fast',
+  plugins: [RevealMarkdown, RevealNotes]
 });
 </script>
 </body>
