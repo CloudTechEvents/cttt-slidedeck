@@ -194,4 +194,4 @@
 .reveal .rating-card .rating-title { left: 381.6px; top: 150.72px; transform: translateY(-.85em); font-size: 39pt; line-height: 1.19; }
 .reveal .rating-card .rating-description { left: 381.6px; top: 234.96px; font-size: 18pt; font-weight: 300; line-height: 1.25; }
 .reveal .rating-card .rating-link { left: 381.6px; top: 352.8px; transform: translateY(-.85em); color: #0072ce; font: 700 16.5pt/1 "Roboto Mono", monospace; }
-.reveal .slide .rating-card .rating-prize { left: 43.2px; top: 410.4px; width: 684px; height: 108px; box-sizing: border-box; padding-top: 21px; background: #fff0df; text-align: center; font-size: 19.5pt; font-weight: 700; line-height: 1.24; }
+.reveal .slide .rating-card .rating-prize { left: 43.2px; top: 410.4px; width: 684px; height: 108px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; background: #fff0df; text-align: center; font-size: 19.5pt; font-weight: 700; line-height: 1.24; }
