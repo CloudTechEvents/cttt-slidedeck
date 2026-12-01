@@ -3,6 +3,6 @@
   "version": "1.0.0",
   "scripts": {
     "start": "npx serve . -p 8000",
-    "pdf": "npm run start & npx decktape reveal http://localhost:8000 \"./Yannick Reekmans - PPFS26 - Scaling Administration Automation using the new Power Platform Admin APIs.pdf\" && kill -9 $(lsof -ti:8000)"
+    "pdf": "npm run start & npx decktape reveal http://localhost:8000 \"./Rolla Norgaard - CTTT2027 - Your amazing and probably also very long session title.pdf\" && kill -9 $(lsof -ti:8000)"
   }
 }
