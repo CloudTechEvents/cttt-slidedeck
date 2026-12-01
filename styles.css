@@ -6,32 +6,192 @@
 @font-face { font-family: "Roboto Mono"; src: url("assets/fonts/roboto-mono-400.ttf"); font-weight: 400; }
 @font-face { font-family: "Roboto Mono"; src: url("assets/fonts/roboto-mono-700.ttf"); font-weight: 700; }
 
-.reveal .slides section {
-  width: 960px;
-  height: 540px;
+.reveal {
+  font-family: Roboto, Arial, sans-serif;
+}
+
+.reveal .slides section.slide {
+  --ink: #0d1f3c;
+  --muted: #3c4e6b;
+  --secondary: #5e7089;
+  --footer: #0071cd;
+  --eyebrow: #0072ce;
+  --egg: #e2effa;
+  --bow: #e3edf6;
+  --code-bg: #f0f5fb;
+  width: 1920px;
+  height: 1080px;
   padding: 0;
+  overflow: hidden;
+  background: #fff;
+  color: var(--ink);
   text-align: left;
 }
 
-.reveal .slide-art {
-  position: absolute;
-  inset: 0;
-  width: 960px;
-  height: 540px;
-  max-width: none;
-  max-height: none;
-  margin: 0;
+.reveal .slides section.dark {
+  --ink: #fff;
+  --muted: #c9d6e8;
+  --secondary: #c9d6e8;
+  --footer: #fff;
+  --eyebrow: #ff8400;
+  --egg: #0071cd;
+  --bow: #122a4e;
+  --code-bg: #142a50;
+  background: #0d1f3c;
 }
 
-.reveal .slide-text {
+.reveal .slide :is(h1, h2, h3, p, pre, blockquote, ol, ul) {
   position: absolute;
   margin: 0;
   padding: 0;
-  line-height: 1;
-  white-space: pre;
-  transform: translateY(-0.85em);
+  color: inherit;
+  text-transform: none;
+  letter-spacing: normal;
+  text-shadow: none;
+  box-shadow: none;
 }
 
-.reveal .tracked-credit {
-  letter-spacing: 1.95px;
+.reveal .slide :is(h1, h2, h3) { font-family: Roboto, Arial, sans-serif; font-weight: 900; }
+.reveal .slide img { max-width: none; max-height: none; margin: 0; }
+.reveal .slide a { color: inherit; text-decoration: none; }
+.reveal .slide a:hover { text-decoration: underline; }
+
+.reveal .event-logo {
+  position: absolute;
+  left: 86.4px;
+  top: 72px;
+  width: 201.6px;
+  height: 148.3px;
+  object-fit: contain;
 }
+.reveal .dark .event-logo,
+.reveal .dark .footer img { filter: brightness(0) invert(1); }
+
+.reveal .footer { position: absolute; inset: 0; pointer-events: none; color: var(--footer); }
+.reveal .footer p {
+  top: 1045.92px;
+  transform: translateY(-.85em);
+  font-size: 21pt;
+  font-weight: 600;
+  line-height: 1;
+}
+.reveal .slide .footer p { letter-spacing: 2px; }
+.reveal .footer p:first-child { left: 86.4px; }
+.reveal .footer p:last-child { left: 1700.77px; }
+.reveal .footer img { position: absolute; left: 914.5px; top: 995.9px; width: 91px; height: 67px; object-fit: contain; }
+
+.reveal .markline { position: absolute; left: 86.4px; top: 94.9px; width: 97.9px; height: 10.8px; border-radius: 8px; background: #ff8400; }
+.reveal .bow {
+  position: absolute;
+  left: 1190.9px;
+  top: 504px;
+  width: 729.1px;
+  height: 576px;
+  background: var(--bow);
+  clip-path: polygon(99.9% 0, 88.35% 0, 84.3% .75%, 80.06% 2.12%, 76.41% 3.75%, 65.94% 9.5%, 54.39% 16.62%, 43.83% 24.25%, 30.7% 35.38%, 17.37% 47.88%, 12.83% 52.75%, 10.07% 56.5%, 6.32% 63.38%, 2.96% 71.5%, 1.18% 77.62%, 0 84.62%, 0 99.88%, .49% 99.88%, .2% 90.88%, .69% 83.25%, 1.68% 77.88%, 3.85% 70.62%, 6.22% 64.88%, 10.86% 56.38%, 13.33% 53.12%, 18.85% 47.25%, 30.8% 36.12%, 44.52% 24.5%, 53.5% 18%, 65.94% 10.25%, 76.9% 4.25%, 82.82% 1.88%, 87.76% .75%, 91.21% .38%, 95.76% .25%, 99.9% .62%);
+  pointer-events: none;
+}
+.reveal .egg {
+  position: absolute;
+  background: var(--egg);
+  pointer-events: none;
+}
+.reveal .section-egg {
+  left: 1076px; top: 115px; width: 844px; height: 961px;
+  clip-path: polygon(93.8% 1.9%, 89.5% .7%, 85.3% .1%, 79% 0, 74.6% .4%, 70.1% 1.2%, 66.8% 2.1%, 54.6% 6.6%, 46.5% 10%, 40% 13.1%, 31.2% 17.9%, 22.5% 23.1%, 16.1% 27.1%, 11.3% 30.6%, 8.4% 33.3%, 5.3% 37.2%, 3.7% 39.7%, 1.8% 43.5%, .6% 47%, .1% 50.1%, .2% 57.9%, .9% 61%, 2.3% 64.7%, 4.1% 67.8%, 6.6% 71.4%, 10% 75.6%, 13% 78.8%, 17.1% 82.3%, 22.1% 86.2%, 27.4% 89.9%, 31.5% 92.3%, 36.5% 94.6%, 39.6% 95.7%, 48.4% 98.2%, 52.5% 98.9%, 65.1% 99.9%, 71.1% 99.9%, 79.7% 99%, 85.8% 97.6%, 93.2% 94.5%, 100% 90.5%, 100% 5.3%, 97.4% 3.7%);
+}
+.reveal .thanks-egg {
+  left: 907px; top: 0; width: 1013px; height: 1080px;
+  clip-path: polygon(57.9% 0, 51.6% 2.7%, 45% 5.9%, 35% 11.6%, 27.1% 16.7%, 18.4% 22.7%, 12.4% 27.3%, 9% 30.5%, 5.4% 35.5%, 3.3% 39.3%, 1.8% 42.5%, .6% 46.5%, .1% 50.3%, 0 56.7%, .4% 60.4%, 1.3% 63.7%, 3.4% 68.7%, 6.1% 73.1%, 10.2% 78.9%, 13.8% 83%, 20% 88.8%, 26.4% 93.9%, 31.6% 97.3%, 36.7% 100%, 89.5% 100%, 95.3% 96.4%, 100% 92.7%, 100% 3%, 96.8% 0);
+}
+
+.reveal .title-slide .landmark { position: absolute; left: 960px; top: 0; width: 960px; height: 1080px; object-fit: fill; }
+.reveal .title-slide .title { left: 100px; top: 421.44px; transform: translateY(-.85em); font-size: 60pt; line-height: 1.2; }
+.reveal .slide .speaker-pill, .reveal .slide .role-pill { background: #ff8400; color: #000; border-radius: 40px; font-size: 19.5pt; font-weight: 700; }
+.reveal .slide.title-slide .speaker-pill { left: 86.4px; top: 698.4px; width: 691.9px; height: 66.3px; box-sizing: border-box; padding: 19px 37px; font-size: 21pt; }
+.reveal .event-date { left: 86.4px; top: 1039.2px; transform: translateY(-.85em); font-size: 19.5pt; line-height: 1; color: var(--muted) !important; }
+
+.reveal .slide-heading { left: 100.9px; top: 203.04px; transform: translateY(-.85em); font-size: 54pt; line-height: 1.193; }
+.reveal .slide-subtitle { left: 100.8px; top: 279.36px; transform: translateY(-.85em); font-size: 36pt; line-height: 1; font-weight: 900; color: var(--secondary) !important; }
+.reveal .sponsor-placeholder { position: absolute; left: 86.5px; top: 332.3px; width: 1747px; height: 633.5px; border: 2px dotted #c7d4e4; display: flex; align-items: center; justify-content: center; box-sizing: border-box; }
+.reveal .sponsor-placeholder p { position: static; font-size: 36pt; font-weight: 300; color: var(--secondary); }
+.reveal .dark .sponsor-placeholder { border-color: #243b5a; }
+.reveal .dark .sponsor-placeholder p { color: #445775; }
+.reveal .slide-list { left: 161.6px; top: 348px; width: 1570px; list-style: none; font-size: 33pt; line-height: 1; font-weight: 300; }
+.reveal .slide-list li { position: relative; margin: 0 0 34px; padding: 0; }
+.reveal .slide-list li::before { content: "•"; position: absolute; left: -60.7px; color: #ff8400; font-family: Arial, sans-serif; }
+.reveal .agenda-slide .slide-list { left: 150px; counter-reset: agenda; }
+.reveal .agenda-slide .slide-list li { counter-increment: agenda; }
+.reveal .agenda-slide .slide-list li::before { content: counter(agenda) "."; left: -49px; font-family: Roboto, Arial, sans-serif; font-weight: 300; }
+.reveal .image-content .slide-list { width: 950px; }
+
+.reveal .photo-frame { position: absolute; filter: drop-shadow(4px 5px 0 #ff8400); }
+.reveal .photo-clip {
+  position: absolute; inset: 0; overflow: hidden;
+  clip-path: polygon(79.61% .97%, 83.62% 2.53%, 87.25% 4.8%, 90.4% 7.84%, 93% 11.65%, 95.13% 16.21%, 96.86% 21.6%, 98.22% 27.87%, 99.18% 34.97%, 99.74% 42.72%, 99.99% 51.71%, 99.84% 61.36%, 99.02% 69.82%, 97.51% 76.32%, 95.33% 81.64%, 92.28% 86.28%, 87.97% 90.47%, 82.79% 93.98%, 77.73% 96.68%, 73.14% 98.38%, 68.67% 99.28%, 64.25% 99.79%, 59.82% 100%, 55.43% 99.83%, 51.22% 99.46%, 47.32% 99.04%, 43.6% 98.43%, 39.72% 97.42%, 35.57% 96.01%, 31.28% 94.21%, 26.87% 91.77%, 22.12% 88.37%, 17.27% 84.33%, 13.04% 80.39%, 9.73% 76.73%, 7.06% 73.16%, 4.86% 69.82%, 3.12% 66.85%, 1.84% 64.12%, .91% 61.39%, .3% 58.59%, .04% 55.81%, .01% 53.04%, .12% 50.33%, .47% 47.63%, 1.18% 44.85%, 2.3% 41.88%, 3.78% 38.83%, 5.58% 35.93%, 7.26% 33.54%, 9.25% 31.29%, 12.77% 28.31%, 18.83% 23.86%, 26.41% 18.68%, 33.7% 14.07%, 40.16% 10.48%, 46.31% 7.48%, 51.94% 4.98%, 56.76% 2.95%, 61.05% 1.44%, 65.42% .47%, 70.22% .03%, 75.11% .14%);
+}
+.reveal .photo-clip img { position: absolute; width: 100%; height: auto; top: -4.87%; }
+.reveal .portrait-single { left: 96.5px; top: 119.5px; width: 652.3px; height: 734.4px; }
+.reveal .portrait-first { left: 34.3px; top: 55.5px; width: 371.7px; height: 424.5px; }
+.reveal .portrait-second { left: 34.2px; top: 552.5px; width: 371.9px; height: 424.6px; }
+.reveal .portrait-first img { top: -2.8%; }
+.reveal .portrait-second img { top: -7.1%; }
+.reveal .content-photo { left: 1180.8px; top: 230.4px; width: 662.4px; height: 720px; }
+.reveal .content-photo img { top: 0; width: 100%; height: 100%; object-fit: cover; }
+
+.reveal .speaker-name { font-size: 54pt; line-height: 1; }
+.reveal .slide .role-pill { box-sizing: border-box; width: 662.4px; height: 60.5px; padding: 17px 37.6px; line-height: 1; }
+.reveal .speaker-bio { font-size: 24pt; line-height: 1.24; font-weight: 300; }
+.reveal .socials { font-family: "Roboto Mono", monospace; font-size: 19.5pt; font-weight: 400; line-height: 2.19; white-space: pre; }
+.reveal .about-one .speaker-name { left: 897px; top: 312.96px; transform: translateY(-.85em); }
+.reveal .about-one .role-pill { left: 882.7px; top: 360px; }
+.reveal .about-one .speaker-bio { left: 896.9px; top: 463px; width: 920px; }
+.reveal .about-one .socials { left: 896.9px; top: 683px; }
+.reveal .about-two .speaker { position: absolute; inset: 0; }
+.reveal .about-two .speaker-name { left: 496.3px; top: 124.8px; transform: translateY(-.85em); }
+.reveal .about-two .role-pill { left: 482px; top: 172.1px; }
+.reveal .about-two .speaker-bio { left: 496.4px; top: 262.76px; width: 682px; font-size: 21pt; line-height: 1.12; }
+.reveal .about-two .socials { left: 1233.38px; top: 254.7px; }
+.reveal .about-two .speaker-second { transform: translateY(497px); }
+.reveal .about-two .speaker-second .speaker-bio { line-height: 1.23; }
+
+.reveal .section-slide .markline { top: 410.4px; }
+.reveal .section-title { left: 100.16px; top: 530.4px; transform: translateY(-.85em); font-size: 66pt; line-height: 1.205; }
+.reveal .section-number { left: 1265.88px; top: 728.64px; transform: translateY(-.85em); font-size: 300pt; line-height: 1; font-weight: 900; color: #0072ce !important; }
+.reveal .dark .section-number { color: #fff !important; }
+
+.reveal .eyebrow { font-family: "Roboto Mono", monospace; font-weight: 700; letter-spacing: 3.9px !important; color: var(--eyebrow) !important; }
+.reveal .number-label { left: 0; top: 216.48px; width: 1920px; transform: translateY(-.85em); text-align: center; font-size: 16.5pt; line-height: 1; }
+.reveal .big-number { left: 0; top: 550.56px; width: 1920px; transform: translateY(-.85em); text-align: center; font-size: 300pt; line-height: 1; font-weight: 900; }
+.reveal .number-description { left: 0; top: 730.56px; width: 1920px; transform: translateY(-.85em); text-align: center; font-size: 36pt; font-weight: 300; color: var(--muted) !important; line-height: 1; }
+
+.reveal .code-slide .markline { top: 151.2px; }
+.reveal .code-label { left: 100.9px; top: 209.28px; transform: translateY(-.85em); font-size: 16.5pt; line-height: 1; }
+.reveal .code-title { left: 100.9px; top: 288.48px; transform: translateY(-.85em); font-size: 45pt; line-height: 1.2; }
+.reveal .code-description { left: 100.9px; top: 473px; width: 590px; font-size: 25.5pt; font-weight: 300; line-height: 1.36; }
+.reveal .slide .code-block { left: 806.4px; top: 180px; width: 1026.7px; height: 770.4px; box-sizing: border-box; border-left: 15.6px solid #ff8400; padding: 28px 64px; background: var(--code-bg); font-family: "Roboto Mono", monospace; font-size: 27pt; line-height: 1.38; white-space: pre-wrap; overflow-wrap: normal; }
+.reveal .code-block code { display: block; max-height: none; padding: 0; overflow: visible; font-family: inherit; }
+.reveal .code-block code span { display: block; margin-bottom: 17px; }
+
+.reveal .quotation-mark { position: absolute; left: 86.4px; top: 108px; width: 208.8px; height: 367.8px; }
+.reveal .quotation-mark::before,
+.reveal .quotation-mark::after { content: ""; position: absolute; inset: 0; background: #ff8400; }
+.reveal .quotation-mark::before { clip-path: polygon(35.06% 1.4%, 31.36% 3.37%, 25.68% 7.43%, 20.99% 11.78%, 17.78% 15.71%, 15.8% 19.5%, 15.06% 22.02%, 15.06% 34.22%, 41.73% 34.22%, 41.73% 23.7%, 42.72% 17.95%, 45.19% 13.18%, 47.9% 9.54%, 50.86% 6.31%); }
+.reveal .quotation-mark::after { clip-path: polygon(73.09% 1.4%, 69.38% 3.37%, 63.7% 7.43%, 59.01% 11.78%, 55.8% 15.71%, 53.83% 19.5%, 53.09% 22.02%, 53.09% 34.22%, 79.75% 34.22%, 79.75% 23.7%, 80.74% 17.95%, 83.46% 12.9%, 88.89% 6.31%); }
+.reveal .quote-slide blockquote { left: 100.9px; top: 379.2px; width: 1526px; transform: translateY(-.85em); font-style: normal; font-size: 66pt; font-weight: 900; line-height: 1.25; background: none; }
+.reveal .quote-credit { left: 100.9px; top: 731.52px; transform: translateY(-.85em); font-size: 19.5pt; line-height: 1; }
+
+.reveal .full-image { position: absolute; inset: 0; width: 1920px; height: 1080px; object-fit: cover; }
+.reveal .caption { left: 86.5px; top: 842.5px; min-height: 108px; box-sizing: border-box; padding: 22px 29px !important; background: #0d1f3c; color: #fff !important; font-size: 28.5pt; line-height: 1.4; }
+
+.reveal .thanks-slide .markline { top: 324px; }
+.reveal .thanks-title { left: 100.9px; top: 469.92px; transform: translateY(-.85em); font-size: 87pt; line-height: 1; }
+.reveal .thanks-description { left: 100.9px; top: 574.08px; transform: translateY(-.85em); font-size: 25.5pt; font-weight: 300; line-height: 1; }
+.reveal .thanks-slide .socials { left: 100.9px; top: 641px; }
+.reveal .rating-card { position: absolute; left: 1044px; top: 252px; width: 770.4px; height: 576px; background: white; color: #0d1f3c; box-shadow: 0 8px 18px #0004; }
+.reveal .rating-card .rating-qr { position: absolute; left: 43.2px; top: 57.6px; width: 302.4px; height: 302.4px; }
+.reveal .rating-card .rating-label { left: 381.6px; top: 87.36px; transform: translateY(-.85em); font-size: 15pt; line-height: 1; color: #0072ce !important; }
+.reveal .rating-card .rating-title { left: 381.6px; top: 150.72px; transform: translateY(-.85em); font-size: 39pt; line-height: 1.19; }
+.reveal .rating-card .rating-description { left: 381.6px; top: 234.96px; font-size: 18pt; font-weight: 300; line-height: 1.25; }
+.reveal .rating-card .rating-link { left: 381.6px; top: 352.8px; transform: translateY(-.85em); color: #0072ce; font: 700 16.5pt/1 "Roboto Mono", monospace; }
+.reveal .slide .rating-card .rating-prize { left: 43.2px; top: 410.4px; width: 684px; height: 108px; box-sizing: border-box; padding-top: 21px; background: #fff0df; text-align: center; font-size: 19.5pt; font-weight: 700; line-height: 1.24; }
